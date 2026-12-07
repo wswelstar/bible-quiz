@@ -2,58 +2,58 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Gift of Readiness | Bible Quiz</title>
+<title>The Gift of a New Identity | Bible Quiz</title>
 <style>
 :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#1c2935;background:#f5f7fa}*{box-sizing:border-box}body{margin:0}main{max-width:640px;margin:auto;padding:20px 16px 22px}header{text-align:center;margin-bottom:15px}.church{color:#536579;font-size:.85rem}h1{font-size:clamp(1.65rem,5vw,2.35rem);margin:5px 0}header p{margin:6px 0;color:#536579;font-size:.95rem}.progress{height:7px;background:#dce3ea;border-radius:10px;overflow:hidden;margin:14px 0 6px}.progress span{display:block;height:100%;width:0;background:#24618c;transition:width .2s}.count{font-size:.85rem;color:#536579;text-align:right}.panel{background:#fff;border:1px solid #dce3ea;border-radius:16px;padding:clamp(18px,4vw,28px);box-shadow:0 2px 9px #1b35500a;min-height:230px}h2{font-size:clamp(1.16rem,3.8vw,1.5rem);line-height:1.35;margin:0 0 22px}.choices{display:flex;gap:12px}.choices button,.next,.restart{font:inherit;font-weight:700;border-radius:10px;min-height:50px;cursor:pointer}.choices button{flex:1;border:1px solid #8b9db0;background:#fff;color:#1c2935}.choices button[aria-pressed="true"]{background:#143e62;border-color:#143e62;color:#fff}.feedback{background:#edf3f8;border-radius:10px;padding:13px 15px;margin-top:17px;line-height:1.5}.feedback strong{display:block;margin-bottom:4px}.feedback[hidden],.next[hidden],.restart[hidden]{display:none}.next,.restart{width:100%;background:#143e62;color:white;border:0;margin-top:14px}.restart{background:#fff;color:#143e62;border:1px solid #8b9db0}.complete{text-align:center}.complete h2{margin-bottom:8px}footer{color:#536579;text-align:center;font-size:.78rem;margin-top:15px}button:focus-visible{outline:3px solid #e7a83e;outline-offset:3px}@media(max-width:400px){main{padding:12px}header{margin-bottom:10px}.panel{padding:16px}.choices button{min-height:52px}}
 </style>
 </head>
 <body><main>
-<header><div class="church">Star of Bethlehem Lutheran Church</div><h1>The Gift of Readiness</h1><p>How does Jesus prepare us for his arrival?</p><div class="progress" aria-hidden="true"><span id="bar"></span></div><div class="count" id="count" aria-live="polite">Question 1 of 7</div></header>
+<header><div class="church">Star of Bethlehem Lutheran Church</div><h1>The Gift of a New Identity</h1><p>What does it mean to belong to Christ?</p><div class="progress" aria-hidden="true"><span id="bar"></span></div><div class="count" id="count" aria-live="polite">Question 1 of 7</div></header>
 <section class="panel" id="panel" aria-live="polite"></section>
 <footer>No sign-in. No submissions. Answers stay on this device while the page is open.</footer>
 </main>
 <script>
 const questions=[
   [
-    "John the Baptist came to testify about the light.",
+    "God’s promise to David pointed ahead to an everlasting kingdom.",
     true,
-    "John 1:6–8 — John pointed people to Jesus, the true light."
+    "2 Samuel 7:12–16; Luke 1:32–33 — Jesus fulfills the promise of David’s everlasting throne."
   ],
   [
-    "John claimed to be the Christ.",
+    "We become children of God by earning that privilege.",
     false,
-    "John 1:19–23 — John denied being the Christ and called people to prepare the Lord’s way."
+    "Galatians 3:26 — We are children of God through faith in Christ Jesus."
   ],
   [
-    "Repentance includes acknowledging our sins.",
+    "In Baptism we are clothed with Christ.",
     true,
-    "1 John 1:8–9 — We confess our sins, trusting God’s promise of forgiveness."
+    "Galatians 3:27 — Baptism joins us to Christ and gives us a new identity."
   ],
   [
-    "We must earn forgiveness before we are ready for Jesus.",
+    "Our past sins are too great for Jesus to forgive.",
     false,
-    "Ephesians 2:8–9 — Salvation is God’s gift, received through faith."
+    "1 Timothy 1:15–16 — Christ came to save sinners, and Paul points to himself as an example of mercy."
   ],
   [
-    "Jesus tells us the exact date of his return.",
+    "All who belong to Christ are heirs of God’s promise.",
+    true,
+    "Galatians 3:28–29 — Our standing before God rests on Christ, not our earthly status."
+  ],
+  [
+    "Being a Christian means we no longer struggle with sin.",
     false,
-    "Matthew 24:36 — The day and hour are not revealed to us."
+    "Galatians 5:17 — The sinful nature and the Spirit remain opposed to one another."
   ],
   [
-    "God works through his Word to strengthen our faith.",
+    "God calls his people to live as those who belong to him.",
     true,
-    "Romans 10:17 — Faith comes through hearing the message of Christ."
-  ],
-  [
-    "Christians can eagerly await Jesus’ return.",
-    true,
-    "Titus 2:11–14 — We wait for our blessed hope, the appearing of our Savior."
+    "1 Peter 2:9 — God makes us his people so that we may proclaim his praises."
   ]
 ];
 let current=0,selected=null;const panel=document.getElementById('panel'),count=document.getElementById('count'),bar=document.getElementById('bar');
 function el(tag,text,cls){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node}
 function render(){panel.replaceChildren();bar.style.width=`${Math.min(current,questions.length)/questions.length*100}%`;
-if(current===questions.length){bar.style.width='100%';count.textContent='Finished!';const wrap=el('div',undefined,'complete');wrap.append(el('h2','You finished the quiz!'),el('p','Jesus prepares us through his grace. Lord Jesus, bring your gifts!'));const restart=el('button','Start over','restart');restart.onclick=()=>{current=0;selected=null;render()};wrap.append(restart);panel.append(wrap);return}
+if(current===questions.length){bar.style.width='100%';count.textContent='Finished!';const wrap=el('div',undefined,'complete');wrap.append(el('h2','You finished the quiz!'),el('p','In Christ, you belong to God. Lord Jesus, bring your gifts!'));const restart=el('button','Start over','restart');restart.onclick=()=>{current=0;selected=null;render()};wrap.append(restart);panel.append(wrap);return}
 count.textContent=`Question ${current+1} of ${questions.length}`;const [q,correct,explanation]=questions[current];panel.append(el('h2',q));const choices=el('div',undefined,'choices');for(const value of [true,false]){const button=el('button',value?'True':'False');button.type='button';button.setAttribute('aria-pressed',String(selected===value));button.onclick=()=>{selected=value;render()};choices.append(button)}panel.append(choices);
 if(selected!==null){const feedback=el('div',undefined,'feedback');feedback.append(el('strong',`${selected===correct?'Correct!':'Not quite.'} The answer is ${correct?'True':'False'}.`),el('div',explanation));panel.append(feedback);const next=el('button',current===questions.length-1?'Finish quiz':'Next question →','next');next.type='button';next.onclick=()=>{current++;selected=null;render()};panel.append(next)}
 }
